@@ -1,9 +1,7 @@
-export class Todo {
-    id : Number;
-    text : string;
-
-    constructor ( id : number, text : string){
-        this.id = id;
-        this.text = text;
-    }
+export interface Todo {
+    id: number;
+    text: string;
+}
+export interface CreateTodoDto {
+    text : string; 
 }
